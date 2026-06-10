@@ -13,7 +13,7 @@ function SideBar () {
     }, [])
 
     return (
-    <aside className='lg:w-1/6 p-4 bg-gray-100 '>
+    <aside className='w-64 shrink-0 p-4 bg-gray-100'>
     <h3 className='uppercase font-medium mb-3'>Categorías</h3>
     
     {!categories ? (<h2>cargando categorias</h2>) : (
