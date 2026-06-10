@@ -8,26 +8,26 @@ import Cart from "../componentes/Cart.jsx";
 import Checkout from "../componentes/Checkout.jsx";
 
 function AppRouter() {
-return(
-    <CartProvider>
-    <BrowserRouter>
-        <div>
-            
-            <Navbar />
-            <div className='flex px-10'>
-            <SideBar/>
-            <Routes>
-                <Route path="/" element={<ProductsContainer/>} />                
-                <Route path="/product/:id" element={ <ProductDetailContainer /> } />
-                <Route path="/category/:categoryName" element={<ProductsContainer/>} />
-                <Route path="/cart" element={<Cart />} />
-                <Route path="/checkout" element={<Checkout />} />
-                <Route path="/*" element={ <div>Not Found</div> } />
-            </Routes>
-                        </div>
-        </div>
-    </BrowserRouter>
-    </CartProvider>
-) 
-}  
+    return (
+        <CartProvider>
+            <BrowserRouter>
+                <div>
+
+                    <Navbar />
+                    <div className='flex px-10'>
+                        <SideBar />
+                        <Routes>
+                            <Route path="/" element={<ProductsContainer />} />
+                            <Route path="/product/:id" element={<ProductDetailContainer />} />
+                            <Route path="/category/:categoryName" element={<ProductsContainer />} />
+                            <Route path="/cart" element={<Cart />} />
+                            <Route path="/checkout" element={<Checkout />} />
+                            <Route path="/*" element={<div>Not Found</div>} />
+                        </Routes>
+                    </div>
+                </div>
+            </BrowserRouter>
+        </CartProvider>
+    )
+}
 export default AppRouter

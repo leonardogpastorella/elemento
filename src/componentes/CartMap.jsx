@@ -16,9 +16,10 @@ function CartMap() {
                         <p>Cantidad: {prod.quantity || 1}</p>
                         <p className="font-medium">Subtotal: $ {(Number(prod.price) * (prod.quantity || 1)).toLocaleString("es-AR")}</p>
                         <div className='flex items-center gap-6 mt-auto'>
-                            <button className='bg-black hover:bg-gray-800 transition text-white p-2 mt-2' onClick={() => {removeFromCart(prod.id)
-                                    toast.info("Producto eliminado del carrito")
-                                }}>
+                            <button className='bg-black hover:bg-gray-800 transition text-white p-2 mt-2' onClick={() => {
+                                removeFromCart(prod.id)
+                                toast.info("Producto eliminado del carrito")
+                            }}>
                                 Eliminar
                             </button>
 

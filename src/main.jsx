@@ -10,7 +10,7 @@ createRoot(document.getElementById('root')).render(
   <StrictMode>
     <App />
     <ToastContainer position="bottom-right"
-    autoClose={1200}
-    hideProgressBar/>
+      autoClose={1200}
+      hideProgressBar />
   </StrictMode>,
 )
