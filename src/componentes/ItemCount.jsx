@@ -36,7 +36,7 @@ function ItemCount({ stock = 10, onAdd }) {
             </div>
 
             <button
-                className="bg-black text-white py-3"
+                className="bg-black hover:bg-gray-800 transition text-white py-3"
                 onClick={() => onAdd(count)}
             >
                 Agregar al carrito
