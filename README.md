@@ -1,16 +1,56 @@
-# React + Vite
+ELEMENTO
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+E-commerce de muebles y decoración desarrollado con React JS como proyecto final integrador.
 
-Currently, two official plugins are available:
+Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+ELEMENTO es una Single Page Application (SPA) que permite a los usuarios explorar un catálogo de muebles y artículos de decoración, filtrar productos por categorías, consultar detalles de cada producto, gestionar un carrito de compras y finalizar pedidos mediante un formulario de checkout.
 
-## React Compiler
+Tecnologías utilizadas
+React JS
+Vite
+React Router
+Firebase Firestore
+Context API
+Tailwind CSS
+React Toastify
+Funcionalidades
+Catálogo de productos obtenido desde Firestore.
+Filtrado por categorías.
+Vista de detalle de producto.
+Selector de cantidad (ItemCount).
+Carrito de compras con Context API.
+Cálculo de subtotales y total de la compra.
+Eliminación de productos del carrito.
+Checkout con formulario de compra.
+Generación de órdenes en Firestore.
+Visualización del ID de la orden generada.
+Notificaciones mediante React Toastify.
+Instalación
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Clonar el repositorio:
 
-## Expanding the ESLint configuration
+git clone [URL_DEL_REPOSITORIO](https://github.com/leonardogpastorella/elemento)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Instalar dependencias:
+
+npm install
+
+Ejecutar en desarrollo:
+
+npm run dev
+
+Generar build de producción:
+
+npm run build
+Deploy
+
+Aplicación desplegada en Vercel:
+
+[URL_DEL_DEPLOY](https://vercel.com/leonardo-gutierrez-pastorella-s-projects/elemento)
+
+Autor
+
+Leonardo Pastorella
+
+Proyecto Final Integrador - React JS

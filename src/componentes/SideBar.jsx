@@ -15,7 +15,7 @@ function SideBar () {
     return (
     <aside className='lg:w-1/6 p-4 bg-gray-100 '>
     <h3 className='uppercase font-medium mb-3'>Categorías</h3>
-    <p className='uppercase mb-10'>Explora la Colección</p>
+    
     {!categories ? (<h2>cargando categorias</h2>) : (
         <ul className='w-full'>
         {categories.map(category => (  

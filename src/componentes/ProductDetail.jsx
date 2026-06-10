@@ -9,11 +9,7 @@ function ProductDetail({product}) {
     return (
                 <div className='flex gap-10 p-5'>
             <div className='w-1/2'>
-                <img
-    className='w-full h-[600px] object-cover bg-gray-200 '
-    src={product?.image}
-    alt={product?.name}
-/>
+                <img className='w-full h-[600px] object-cover bg-gray-200 'src={product?.image}alt={product?.name}/>
             </div>
             <div className='w-1/2 self-center flex flex-col gap-5'>
                 <h2 className='text-5xl font-medium' >{product?.name}</h2>
